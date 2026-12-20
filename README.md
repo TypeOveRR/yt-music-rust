@@ -1,4 +1,4 @@
-#Better YT music.
+Better YT music.
 
 Unofficial client. Not affiliated with, endorsed by, or connected to Google or YouTube.
 
