@@ -1,0 +1,30 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+*.pdb
+
+# Sensitive user data & cookies (never commit!)
+*.enc
+*.ck
+*cookie*.txt
+*cookies*.txt
+cookies/
+.tmp_*.ck
+
+# Runtime logs & local user state
+*.log
+app.log
+settings.json
+session.json
+favorites.json
+playlists.json
+liked_cache.json
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
