@@ -1,4 +1,5 @@
 #Better YT music.
+
 Unofficial client. Not affiliated with, endorsed by, or connected to Google or YouTube.
 
 A lightweight, 100% native Windows desktop YouTube Music player written in Rust (`eframe`/`egui`), designed for gaming with minimal RAM and **0.0% idle/tray CPU** usage.
